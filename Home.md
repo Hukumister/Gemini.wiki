@@ -1,4 +1,4 @@
-## Welcome to the Gemini wiki!
+## Gemini wiki!
 
 * [Основные компоненты](https://github.com/HaronCode/Gemini/wiki/Основные-компоненты) 
 * [Начало работы](https://github.com/HaronCode/Gemini/wiki/Начало-работы)
