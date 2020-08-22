@@ -1,1 +1,9 @@
-Welcome to the Gemini wiki!
+## Welcome to the Gemini wiki!
+
+* [Основные компоненты](https://github.com/HaronCode/Gemini/wiki/Main-components) 
+* [Начало работы](https://github.com/HaronCode/Gemini/wiki/Getting-started)
+* Самай простой кейс
+* Ассинхронная работа 
+* Соединение нескольких Store
+* Перехват ошибок Store
+* Как правильно соединить Store с View
