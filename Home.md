@@ -2,7 +2,7 @@
 
 * [Основные компоненты](https://github.com/HaronCode/Gemini/wiki/Main-components) 
 * [Начало работы](https://github.com/HaronCode/Gemini/wiki/Getting-started)
-* Самый простой кейс
+* [Самый простой кейс](https://github.com/HaronCode/Gemini/wiki/ReducerStore)
 * Ассинхронная работа 
 * Соединение нескольких Store
 * Перехват ошибок Store
