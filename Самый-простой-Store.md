@@ -5,8 +5,7 @@
 ## ReducerStore
 
 ```kotlin
-@PerFragment
-class CounterStore @Inject constructor() : ReducerStore<Action, State, Nothing>(
+class CounterStore : ReducerStore<Action, State, Nothing>(
     initialState = State(),
     reducer = ReducerImpl(),
     coroutineDispatcher = Dispatchers.Main
