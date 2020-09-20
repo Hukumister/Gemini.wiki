@@ -10,7 +10,7 @@
 Для того, чтобы добавить поддержку Event нужно сделать следующие шаги 
 1. Добавить класс **Event**, а также **EventProducer**
 2. Унаследовать во **view** интерфейс **StoreEventListener**
-3. Добавить **bind правило** для **Event** в **BindingFactory**
+3. Добавить **bind правило** для **Event** в **BindingRulesFactory**
 
 Ниже приведен код Store в котором добавлены **Event** и **EventProducer**
 ```kotlin 
@@ -82,7 +82,7 @@ class SearchFragment : Fragment(), StoreEventListener<Event> {
 }
 ```
 
- После нужно добавить новое правильно в **BindingFactory**:
+ После нужно добавить новое правильно в **BindingRulesFactory**:
 ```kotlin
 class SearchFactory (
     private val store: SearchStore
